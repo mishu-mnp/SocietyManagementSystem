@@ -1,0 +1,6 @@
+@SocietyManagementSystem_HostAddress = http://localhost:5257
+
+GET {{SocietyManagementSystem_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
